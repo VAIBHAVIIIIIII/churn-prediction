@@ -1,4 +1,6 @@
-# Telco Churn & Retention
+<a href="https://github.com/VAIBHAVIIIIIII"><img src="sketch.svg" width="100%" alt="Churn prediction — who might leave? Back to Vaibhavi’s sketchbook"/></a>
+
+## Churn prediction
 
 A Streamlit dashboard that estimates churn risk from customer account and billing data. It lets you compare two outreach rankings under the same contact budget and review logistic regression and gradient boosting on a held-out test set.
 
